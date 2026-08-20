@@ -1,0 +1,4 @@
+interface:
+  display_name: "Progress"
+  short_description: "Regenerate and reconcile the progress tracker"
+  default_prompt: "Use $progress to regenerate PROGRESS.md from the PRD and reconcile it against the actual repo state."

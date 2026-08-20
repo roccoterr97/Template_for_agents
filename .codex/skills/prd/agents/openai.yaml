@@ -1,0 +1,4 @@
+interface:
+  display_name: "PRD"
+  short_description: "Interview the engineer and write the master plan"
+  default_prompt: "Use $prd to turn my product idea into a complete PRD.md and generate PROGRESS.md from its milestones."

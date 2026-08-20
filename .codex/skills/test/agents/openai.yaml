@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test"
+  short_description: "Run validations and plan fixes without editing code"
+  default_prompt: "Use $test to validate the work described by the provided plan and save a test report."

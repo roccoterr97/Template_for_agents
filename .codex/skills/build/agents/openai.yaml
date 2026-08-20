@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build"
+  short_description: "Execute an approved implementation plan"
+  default_prompt: "Use $build to implement the tasks in the provided plan file and save a build report."

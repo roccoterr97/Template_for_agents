@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan"
+  short_description: "Plan the next task into .agent/plans/"
+  default_prompt: "Use $plan to write an executable plan for the next task and update PROGRESS.md."

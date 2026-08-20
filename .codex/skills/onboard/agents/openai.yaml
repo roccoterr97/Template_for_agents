@@ -1,0 +1,4 @@
+interface:
+  display_name: "Onboard"
+  short_description: "Survey a codebase and summarize its current state"
+  default_prompt: "Use $onboard to inspect this repository and produce a concise onboarding summary."
